@@ -15,22 +15,49 @@
 			type="text/css"
 			href="https://mayasportfolio.nekoweb.org/media/me.jpg">
     <style>
+		body {
+			background-image: url("MEDIA/subtle-textured-wall-blue.jpg");
+			background-size: 1200px 610px;
+			background-attachment: fixed;
+			}
+		@font-face {
+			font-family: "pixelFont"; /* Name your font */
+			src: url("https://mayasportfolio.nekoweb.org/windows-bold[1].ttf");
+			font-weight: normal;
+			font-style: normal;
+			font-display: swap; /* Helps prevent render-blocking */
+			}
 
-				body {
-					background-image: url("MEDIA/subtle-textured-wall-blue.jpg");
-					background-size: 1200px 610px;
-					background-attachment: fixed;
-				}
-				@font-face {
-					font-family: "pixelFont"; /* Name your font */
-					src: url("https://mayasportfolio.nekoweb.org/windows-bold[1].ttf");
-					font-weight: normal;
-					font-style: normal;
-					font-display: swap; /* Helps prevent render-blocking */
-				}
+		.shelf {
+			background-image: url('https://mayasportfolio.nekoweb.org/media/pixelbookshelf.png');
+			background-size: 1800px;
+			width: 1800px;
+			height: 2400px;
+			border: 0 solid #ccc;
+			overflow-x: hidden;
+			overflow-y: hidden;
+			z-index: 1;
+  		}
 
 					
 				
 		</style>
-  </head>
+  	</head>
+	<body>
+
+
+		
+		<div class="shelf">
+				<!-- BOOKS -->
+			<div class="books">
+				
+			</div>
+		</div>	
+
+
+
+
+
+		
+	</body>
 </html>
