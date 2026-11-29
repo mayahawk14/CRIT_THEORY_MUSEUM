@@ -29,18 +29,23 @@
 			}
 
 		.shelf {
-			background-image: url("MEDIA/museumbg.png");
+			background-image: url("MEDIA/MuseuBG.png");
 			background-size: 800px;
 			width: 1800px;
-			height: 800px;
+			height: 700px;
 			border: 2 solid #ccc;
 			overflow-x: hidden;
 			overflow-y: hidden;
 			z-index: 1;
   		}
 
-					
-				
+		.books {
+			position: shelf; /* Positions image relative to the container */
+			display: flex;
+			z-index: 2;
+  				
+		}
+		
 		</style>
   	</head>
 	<body>
