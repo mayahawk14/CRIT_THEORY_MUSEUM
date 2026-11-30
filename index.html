@@ -45,8 +45,114 @@
 			z-index: 2;
   				
 		}
+			
+	
+		/* The Modal (background) */
+			.modal {
+			  display: none; /* Hidden by default */
+			  position: fixed; /* Stay in place */
+			  z-index: 1; /* Sit on top */
+			  padding-top: 100px; /* Location of the box */
+			  left: 0;
+			  top: 0;
+			  width: 100%; /* Full width */
+			  height: 100%; /* Full height */
+			  overflow: auto; /* Enable scroll if needed */
+			  background-color: rgb(255,255,255); /* Fallback color */
+			  background-color: rgba(0,0,0,0); /* Black w/ opacity */
+			}
+			
+			/* Modal Content */
+			.modal-content {
+			  background-color: #fefefe;
+			  margin: auto;
+			  padding: 20px;
+			  border: 1px solid #888;
+			  width: 40%;
+			}
+			
+			/* The Close Button */
+			.close {
+			  color: #aaaaaa;
+			  float: right;
+			  font-size: 28px;
+			  font-weight: bold;
+			}
+			
+			.close:hover,
+			.close:focus {
+			  color: #000;
+			  text-decoration: none;
+			  cursor: pointer;
+			}
+
+		/* ART CSS */
+
+		.testArt {
+			background-image: url("https://mayasportfolio.nekoweb.org/media/books/TGFSPINE.png");
+			background-size: cover;
+			position: absolute;
+			width: 70px;
+			height: 320px;
+			top: 225px;
+			left: 220px;
+			transition: all 0.2s ease-in-out; 
+ 					
+					
+	}	.testArt:hover {
+		
+			width: 85px;
+			height: 340px;
+			top: 220px;
+			left: 210px;
+			z-index: 2;
+	}
+
+		/* ART OVERLAY CSS*/
+		#overlaytgf {
+			  
+			display: flex;
+		  	justify-content: center; /* Horizontal alignment */
+		 	 align-items: center;     /* Vertical alignment */
+		  	height: 100vh;  
+		  	display: none; /* Hidden by default */
+		  	width: 500px; /* Full width (cover the whole page) */
+		  	height: 700px; /* Full height (cover the whole page) */
+		  	padding: 30px 30px 30px 30px;
+		  	background-color: rgba(0,0,0,0.5); /* Black background with opacity */
+		  	z-index: 5; /* Specify a stack order in case you're using a different order for other elements */
+		  /*cursor: pointer; /* Add a pointer on hover */
+		}	
 		
 		</style>
+	  	<script>
+				
+			// Get the modal
+			var modal = document.getElementById("myModal");
+			
+			// Get the button that opens the modal
+			var btn = document.getElementById("myBtn");
+			
+			// Get the <span> element that closes the modal
+			var span = document.getElementsByClassName("close")[0];
+			
+			// When the user clicks the button, open the modal 
+			btn.onclick = function() {
+			  modal.style.display = "block";
+			}
+			
+			// When the user clicks on <span> (x), close the modal
+			span.onclick = function() {
+			  modal.style.display = "none";
+			}
+			
+			// When the user clicks anywhere outside of the modal, close it
+			window.onclick = function(event) {
+			  if (event.target == modal) {
+			    modal.style.display = "none";
+			  }
+			}
+		</script>
   	</head>
 	<body>
 
@@ -55,9 +161,39 @@
 		<div class="shelf">
 				<!-- BOOKS -->
 			<div class="books">
-				
+				<!-- Trigger/Open The Modal -->
+			<button id="myBtn" class="image-button">
+				<img class="folder" src="https://mayasportfolio.nekoweb.org/media/finalfolderpng.png" style="top: 100px; left: 130px;">
+			</button>
+			<p class="folder" style="top:155px; left: 140px; color: white;">about</p>
+			
+			
+			<!-- The Modal -->
+			<div id="myModal" class="modal">
+			
+			  <!-- Modal content -->
+				<div class="modal-content">
+			    	<span class="close">&times;</span>
+			    
+
+						<div style="padding: 10px;">
+							<h2>ABOUT</h2>
+					    	<p style="font-family: times">Welcome to my room! <br>I made this site to express myself in a creative way, using my love for programming to combine my interests for people to see!</p>
+					    	<br>
+					    	<p style="font-family: times"> My goal for this site is to strengthen my skills in HTML, CSS, and JavaScript, but also grow in my ability to express myself and gain a solid perception of who I want to be</p>
+					  	</div>
+					</div>
+			  	</div>
+			  	
 			</div>
-		</div>	
+
+
+
+				
+			</div> <!-- books -->
+
+			
+		</div>	<!-- shelf -->
 
 
 
