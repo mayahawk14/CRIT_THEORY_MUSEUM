@@ -49,11 +49,9 @@
 		body {font-family: Arial, Helvetica, sans-serif;}
 		
 		.filterDiv {
-		  border: 20px solid transparent;
 
   /* 2. Apply the image: [source] [slice] [repeat] */
-  		  border-image: url("https://png.pngtree.com/png-vector/20250609/ourmid/pngtree-elegant-gold-ornate-picture-frame-png-image_16506719.png") 100 round;
-		  float: left;
+  		  float: left;
 		  /* background-color: #2196F3; */
 		  color: #ffffff;
 		  width: 430px;
@@ -75,10 +73,11 @@
 		
 		/* Style the buttons */
 		.btn {
-		  border: none;
+		  border: 20px solid transparent;
+		  border-image: url("https://png.pngtree.com/png-vector/20250609/ourmid/pngtree-elegant-gold-ornate-picture-frame-png-image_16506719.png") 100 round;
 		  outline: none;
-		  padding: 12px 16px;
-		  /* background-color: #f1f1f1; */
+		  /* padding: 12px 16px;
+		  background-color: #f1f1f1; */
 		  cursor: pointer;
 		}
 		
@@ -92,19 +91,6 @@
 		  color: white;
 		}
 
-		.testModalA {
-		  	display: none; /* Hidden by default */
-		  	position: fixed; /* Stay in place */
-		  	z-index: 1; /* Sit on top */
-		  	padding-top: 100px; /* Location of the box */
-		  	left: 0;
-		  	top: 0;
-		  	width: 100%; /* Full width */
-		  	height: 100%; /* Full height */
-		  	overflow: auto; /* Enable scroll if needed */
-		  	background-color: rgb(0,0,0); /* Fallback color */
-		  	background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
-		}
 
 		.modal-content {
 		  	background-color: #ccc;
@@ -119,7 +105,7 @@
 		  display: none; /* Hidden by default */
 		  position: fixed; /* Stay in place */
 		  z-index: 1; /* Sit on top */
-		  padding-top: 60px; /* Location of the box */
+		  padding-top: 40px; /* Location of the box */
 		  left: 0;
 		  top: 0;
 		  width: 100%; /* Full width */
