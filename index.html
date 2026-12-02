@@ -154,7 +154,7 @@
 
 
 		.bottombar {
-			background-image: url("MEDIA/finaltrim.png");
+			/* background-image: url("MEDIA/finaltrim.png"); */
 			position: body;
 			bottom: 0;       /* Aligns the element with the bottom edge */ 
 			left: 0;
@@ -163,6 +163,16 @@
 			padding:0;
 			margin:0;/* Positions the element relative to the browser window */
 	
+		}
+
+		.plaque {
+			background-color: white;
+			box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+			width: 50px;
+			height: 45px;
+			font-size: 5px;
+			font-family: "Times New Roman", serif;
+			
 		}
 		
 
@@ -194,7 +204,7 @@
 			  
 			display: flex;
 		  	justify-content: center; /* Horizontal alignment */
-		 	 align-items: center;     /* Vertical alignment */
+		 	align-items: center;     /* Vertical alignment */
 		  	height: 100vh;  
 		  	display: none; /* Hidden by default */
 		  	width: 500px; /* Full width (cover the whole page) */
@@ -211,7 +221,7 @@
 
 		<h2>Filter DIV Elements</h2>
 
-		<div id="myBtnContainer" style="border: 2px solid #3b82f6; border-radius: 5px;">
+		<div id="myBtnContainer" ">
 			<button class="btn active" onclick="filterSelection('all')"> Show all</button>
 			<button class="btn" onclick="filterSelection('a')"> A</button>
 			<button class="btn" onclick="filterSelection('b')"> B</button>
@@ -247,7 +257,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn2" class="image-button" style="height: 30px;" data-modal="myModal2">Open Blurb</button>
+					<button id="myBtn2" class="image-button plaque" style="height: 30px;" data-modal="myModal2">Open Blurb</button>
 					<div id="myModal2" class="modal">
 		
 			  			<!-- Modal content -->
@@ -286,7 +296,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn4" class="image-button" style="height: 30px;" data-modal="myModal4">Open Blurb</button>
+					<button id="myBtn4" class="image-button plaque" style="height: 30px;" data-modal="myModal4">Open Blurb</button>
 					<div id="myModal4" class="modal">
 		
 			  			<!-- Modal content -->
@@ -326,7 +336,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn6" class="image-button" style="height: 30px;" data-modal="myModal6">Open Blurb</button>
+					<button id="myBtn6" class="image-button plaque" style="height: 30px;" data-modal="myModal6">Open Blurb</button>
 					<div id="myModal6" class="modal">
 		
 			  			<!-- Modal content -->
@@ -365,7 +375,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn8" class="image-button" style="height: 30px;" data-modal="myModal8">Open Blurb</button>
+					<button id="myBtn8" class="image-button plaque" style="height: 30px;" data-modal="myModal8">Open Blurb</button>
 					<div id="myModal8" class="modal">
 		
 			  			<!-- Modal content -->
@@ -392,8 +402,7 @@
 
 		
 		<div class="bottombar">
-        	<!-- <img src="MEDIA/finaltrim.png"> -->
-			<p> </p>
+        	<img src="MEDIA/finaltrim.png">
         </div>
 
     
