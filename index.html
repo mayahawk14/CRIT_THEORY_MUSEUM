@@ -17,7 +17,7 @@
     <style>
 		body {
 			background-image: url("MEDIA/subtle-textured-wall-blue.jpg");
-			background-size: 1200px 1600px;
+			background-size: 1200px 1900px;
 			background-attachment: fixed;
 			overflow-y: auto;
 			}
@@ -41,7 +41,7 @@
   		}
 
 		.books {
-			position: absolute; /* Positions image relative to the container */
+			position: shelf; /* Positions image relative to the container */
 			display: flex;
 			z-index: 2;
   				
@@ -139,13 +139,8 @@
 		  cursor: pointer;
 		}
 
-		.image-button {
-			border: 20px solid transparent;
-		  	border-image: url("https://png.pngtree.com/png-vector/20250609/ourmid/pngtree-elegant-gold-ornate-picture-frame-png-image_16506719.png") 2 round;
-		  	
-		}
 
-		.image-button:hover {
+		.pictures:hover {
 			transform: scale(1.1);
 		}
 
@@ -240,7 +235,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn2" class="reg-button" style="height: 30px;" data-modal="myModal2">Open Blurb</button>
+					<button id="myBtn2" class="image-button" style="height: 30px;" data-modal="myModal2">Open Blurb</button>
 					<div id="myModal2" class="modal">
 		
 			  			<!-- Modal content -->
@@ -279,7 +274,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn4" class="reg-button" style="height: 30px;" data-modal="myModal4">Open Blurb</button>
+					<button id="myBtn4" class="image-button" style="height: 30px;" data-modal="myModal4">Open Blurb</button>
 					<div id="myModal4" class="modal">
 		
 			  			<!-- Modal content -->
@@ -303,7 +298,7 @@
 				<div class="filterDiv c" style="position: absolute; top: 200px; left: 920px;">
     
 			  		<!-- Trigger/Open The Modal -->
-					<button id="myBtn5" class="image-button" data-modal="myModal5">
+					<button id="myBtn5" class="image-button"  data-modal="myModal5">
 						<img class="folder" style="max-height: 300px;" src="https://www.seegreatart.art/wp-content/uploads/2022/11/Hopper_Nighthawks-1136x619.jpg">
 					</button>
 			        
@@ -319,7 +314,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn6" class="reg-button" style="height: 30px;" data-modal="myModal6">Open Blurb</button>
+					<button id="myBtn6" class="image-button" style="height: 30px;" data-modal="myModal6">Open Blurb</button>
 					<div id="myModal6" class="modal">
 		
 			  			<!-- Modal content -->
@@ -358,7 +353,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn8" class="regbutton" style="height: 30px;" data-modal="myModal8">Open Blurb</button>
+					<button id="myBtn8" class="image-button" style="height: 30px;" data-modal="myModal8">Open Blurb</button>
 					<div id="myModal8" class="modal">
 		
 			  			<!-- Modal content -->
