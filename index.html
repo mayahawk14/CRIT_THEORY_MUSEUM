@@ -41,7 +41,7 @@
   		}
 
 		.books {
-			position: shelf; /* Positions image relative to the container */
+			position: absolute; /* Positions image relative to the container */
 			display: flex;
 			z-index: 2;
   				
@@ -149,6 +149,16 @@
 			transform: scale(1.1);
 		}
 
+		.reg-button {
+			border: none;
+			outline: none;
+	  		padding: 12px 16px;
+	  		background-color: #f1f1f1;
+	  		cursor: pointer;
+		}
+
+		
+
 
 		/* ART CSS */
 
@@ -230,8 +240,8 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn3" style="height: 30px;" data-modal="myModal3">Open Blurb</button>
-					<div id="myModal3" class="modal">
+					<button id="myBtn2" class="reg-button" style="height: 30px;" data-modal="myModal2">Open Blurb</button>
+					<div id="myModal2" class="modal">
 		
 			  			<!-- Modal content -->
 						<div class="modal-content">
@@ -253,12 +263,12 @@
 				<div class="filterDiv b" style="position: absolute; top: 350px; left: 490px;">
     
 			  		<!-- Trigger/Open The Modal -->
-					<button id="myBtn2" class="image-button" data-modal="myModal2">
+					<button id="myBtn3" class="image-button" data-modal="myModal3">
 						<img class="folder" style="max-height: 300px;" src="https://www.pineapplegallery.com.au/wp-content/uploads/2023/06/Andy-Warhol-Self-Portrait-Fright-Wig65-scaled-1.jpeg">
 					</button>
 			        
 			    	<!-- The Modal -->
-					<div id="myModal2" class="modal">
+					<div id="myModal3" class="modal">
 			
 			  			<!-- Modal content -->
 						<div class="modal-content">
@@ -269,7 +279,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn4" style="height: 30px;" data-modal="myModal4">Open Blurb</button>
+					<button id="myBtn4" class="reg-button" style="height: 30px;" data-modal="myModal4">Open Blurb</button>
 					<div id="myModal4" class="modal">
 		
 			  			<!-- Modal content -->
@@ -289,7 +299,7 @@
 
 
 
-				
+			
 				<div class="filterDiv c" style="position: absolute; top: 200px; left: 920px;">
     
 			  		<!-- Trigger/Open The Modal -->
@@ -309,7 +319,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn6" style="height: 30px;" data-modal="myModal6">Open Blurb</button>
+					<button id="myBtn6" class="reg-button" style="height: 30px;" data-modal="myModal6">Open Blurb</button>
 					<div id="myModal6" class="modal">
 		
 			  			<!-- Modal content -->
@@ -348,7 +358,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn8" style="height: 30px;" data-modal="myModal8">Open Blurb</button>
+					<button id="myBtn8" class="regbutton" style="height: 30px;" data-modal="myModal8">Open Blurb</button>
 					<div id="myModal8" class="modal">
 		
 			  			<!-- Modal content -->
