@@ -33,7 +33,7 @@
 			background-image: url("MEDIA/museumbg.png");
 			background-size: 800px;
 			width: 1800px;
-			height: 700px;
+			height: 1900px;
 			border: 2 solid #ccc;
 			overflow-x: hidden;
 			overflow-y: hidden;
@@ -178,6 +178,10 @@
 			padding: 6px;
 			
 		}
+
+		.navigation {
+			
+		}
 		
 
 
@@ -223,14 +227,16 @@
   	</head>
 	<body>
 
-		<h2>Filter DIV Elements</h2>
+		<h1>The Gallery</h1>
 
-		<div id="myBtnContainer" >
+		<div id="myBtnContainer" class="navigation">
 			<button class="btn active" onclick="filterSelection('all')"> Show all</button>
-			<button class="btn" onclick="filterSelection('a')"> A</button>
-			<button class="btn" onclick="filterSelection('b')"> B</button>
-			<button class="btn" onclick="filterSelection('c')"> C</button>
-		  	<button class="btn" onclick="filterSelection('d')"> D</button>
+			<button class="btn" onclick="filterSelection('Behaviorism')">Behaviorism</button>
+			<button class="btn" onclick="filterSelection('Modernity/MediumTheory')">Modernity/Medium Theory</button>
+			<button class="btn" onclick="filterSelection('FemGen')">Feminism & Gender</button>
+		  	<button class="btn" onclick="filterSelection('Post-Colonialism')">Post-Colonialism</button>
+			<button class="btn" onclick="filterSelection('Post-Modermity')">Post-Modernity</button>
+			<button class="btn" onclick="filterSelection('Pastiche')">Pastiche</button>
 		</div>
 
 
@@ -244,7 +250,7 @@
 
 		<!-- DINNER GIF -->
 				
-				<div class="filterDiv a" style="position: absolute; top: 160px; left: 70px;">
+				<div class="filterDiv Post-Modernism" style="position: absolute; top: 160px; left: 70px;">
     
 			  		<!-- Trigger/Open The Modal -->
 					<button id="myBtn" class="image-button" data-modal="myModal">
@@ -283,7 +289,7 @@
 <!-- ///////////////////////////////////////////////////////////////////////////////////// -->
 
 			<!--CINEMA PASTICHE -->
-				<div class="filterDiv b" style="position: absolute; top: 350px; left: 490px;">
+				<div class="filterDiv Pastiche" style="position: absolute; top: 350px; left: 490px;">
     
 			  		<!-- Trigger/Open The Modal -->
 					<button id="myBtn3" class="image-button" data-modal="myModal3">
@@ -342,7 +348,7 @@
 
 
 			<!-- STATUR OF LIBERTY -->
-				<div class="filterDiv c" style="position: absolute; top: 200px; left: 920px;">
+				<div class="filterDiv Behaviorism" style="position: absolute; top: 200px; left: 920px;">
     
 			  		<!-- Trigger/Open The Modal -->
 					<button id="myBtn5" class="image-button"  data-modal="myModal5">
@@ -378,13 +384,13 @@
 		
 					</div>
         
-				</div> <!-- filterdiv 2 -->
+				</div> <!-- filterdiv 3 -->
 
 <!-- ///////////////////////////////////////////////////////////////////////////////////// -->
 
 
 								
-				<div class="filterDiv d" style="position: absolute; top: 330px; left: 1000px;">
+				<div class="filterDiv FemGen" style="position: absolute; top: 330px; left: 1400px;">
     
 			  		<!-- Trigger/Open The Modal -->
 					<button id="myBtn7" class="image-button" data-modal="myModal7">
@@ -420,9 +426,68 @@
 		
 					</div>
         
-				</div> <!-- filterdiv 2 -->
+				</div> <!-- filterdiv 4 -->
 
 <!-- ///////////////////////////////////////////////////////////////////////////////////// -->
+
+
+				<!--CINEMA PASTICHE -->
+				<div class="filterDiv Behaviorism" style="position: absolute; top: 750px; left: 200px;">
+    
+			  		<!-- Trigger/Open The Modal -->
+					<button id="myBtn3" class="image-button" data-modal="myModal3">
+						<img class="folder" style="max-height: 200px;" src="MEDIA/ScreenRecording2026-09-09at11.17.52AM-ezgif.com-video-to-gif-converter.gif">
+					</button>
+			        
+			    	<!-- The Modal -->
+					<div id="myModal3" class="modal">
+			
+			  			<!-- Modal content -->
+						<div class="modal-content">
+							<span class="close">&times;</span>
+							<video width="800" controls>
+								<source src="MEDIA/CinemaPastiche-1.mov" type="video/mov">
+								<source src="MEDIA/CinemaPastiche-1.mov" type="video/mp4">
+								Your browser does not support the video tag.
+							</video>
+						</div>
+			                
+					</div>
+
+					<!-- BLURB BUTTON & MODAL -->
+					<button id="myBtn4" class="image-button plaque" data-modal="myModal4"><strong>Cinema Pastiche</strong><br><br>Film Reel-style cinematography edit<br><br>Maya Hawkins</button>
+					<div id="myModal4" class="modal">
+		
+			  			<!-- Modal content -->
+						<div class="modal-content">
+							<span class="close">&times;</span>
+							<div style="display: flex;">
+								<video width="640" controls>
+									<source src="MEDIA/CinemaPastiche-1.mov" type="video/mov">
+								  	<source src="MEDIA/CinemaPastiche-1.mov" type="video/mp4">
+								  	Your browser does not support the video tag.
+								</video>
+								<div>
+									<h1>Cinema Pastiche</h1>
+									<p style="line-height: 1.5; color: black; padding: 20px;">I chose to put together a small collection of cinematography shots from three
+										21st century-era movies that I admire, edited into the look of a Super 8 film reel to look aged and show the contrast of how far we've 
+										come in the world of cinema. Realistically, Super 8 film cameras are not that old, but I've always loved the aged, grainy look it gives 
+										footage. I feel like it can sometimes elevate a scene and really offers an authentic, stripped down aesthetic while not looking too rugged 
+										or undone. Despite how much time has passed since it was the pinnacle of film camera equipment, it still holds up as an esteemed, nostalgic, 
+										and respected brand and visual atmosphere.
+										The three films that I chose were Moonlight (2016) directed by Barry Jenkins and shot by James Laxton, Dune Part 2 (2024) directed by Denis 
+										Villenuve and shot by Greig Fraser, and Portrait of a Lady on Fire (2019) by Celine Sciamma with cinematographer Claire Mathon. 
+									</p>
+								</div>
+							</div>
+						</div>
+		
+					</div>
+        
+				</div> <!-- filterdiv 5 -->
+
+<!-- ///////////////////////////////////////////////////////////////////////////////////// -->
+
 
 				
 			</div> <!-- books -->
