@@ -179,8 +179,9 @@
 			
 		}
 
-		.navigation {
-			
+
+		.museumEntrance {
+			position: fixed:
 		}
 		
 
@@ -227,16 +228,19 @@
   	</head>
 	<body>
 
-		<h1>The Gallery</h1>
+		<div class="museumEntrance">
 
-		<div id="myBtnContainer" class="navigation">
-			<button class="btn active" onclick="filterSelection('all')"> Show all</button>
-			<button class="btn" onclick="filterSelection('Behaviorism')">Behaviorism</button>
-			<button class="btn" onclick="filterSelection('Modernity/MediumTheory')">Modernity/Medium Theory</button>
-			<button class="btn" onclick="filterSelection('FemGen')">Feminism & Gender</button>
-		  	<button class="btn" onclick="filterSelection('Post-Colonialism')">Post-Colonialism</button>
-			<button class="btn" onclick="filterSelection('Post-Modermity')">Post-Modernity</button>
-			<button class="btn" onclick="filterSelection('Pastiche')">Pastiche</button>
+			<h1 style="text-align: center;">The Gallery</h1>
+	
+			<div id="myBtnContainer" class="navigation">
+				<button class="btn active" onclick="filterSelection('all')"> Show all</button>
+				<button class="btn" onclick="filterSelection('Behaviorism')">Behaviorism</button>
+				<button class="btn" onclick="filterSelection('Modernity/MediumTheory')">Modernity/Medium Theory</button>
+				<button class="btn" onclick="filterSelection('FemGen')">Feminism & Gender</button>
+			  	<button class="btn" onclick="filterSelection('POCO')">Post-Colonialism</button>
+				<button class="btn" onclick="filterSelection('POMO')">Post-Modernity</button>
+				<button class="btn" onclick="filterSelection('Pastiche')">Pastiche</button>
+			</div>
 		</div>
 
 
@@ -250,7 +254,7 @@
 
 		<!-- DINNER GIF -->
 				
-				<div class="filterDiv Post-Modernism" style="position: absolute; top: 160px; left: 70px;">
+				<div class="filterDiv POMO" style="position: absolute; top: 160px; left: 70px;">
     
 			  		<!-- Trigger/Open The Modal -->
 					<button id="myBtn" class="image-button" data-modal="myModal">
@@ -370,7 +374,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn6" class="image-button plaque" data-modal="myModal6"><strong>Liberty's Tears</strong>Sketched portrait on paper<br><br>Ava Carzola</button>
+					<button id="myBtn6" class="image-button plaque" data-modal="myModal6"><strong>Liberty's Tears</strong><br><br>Sketched portrait on paper<br><br>Ava Carzola</button>
 					<div id="myModal6" class="modal">
 		
 			  			<!-- Modal content -->
@@ -495,8 +499,8 @@
 
 
 				
-			<!-- STATUR OF LIBERTY -->
-				<div class="filterDiv Modernity/MeduimTheory" style="position: absolute; top: 640px; left: 300px;">
+			<!-- MESSAGES -->
+				<div class="filterDiv Modernity/MediumTheory" style="position: absolute; top: 680px; left: 590px;">
     
 			  		<!-- Trigger/Open The Modal -->
 					<button id="myBtn11" class="image-button"  data-modal="myModal11">
@@ -515,7 +519,7 @@
 					</div>
 
 					<!-- BLURB BUTTON & MODAL -->
-					<button id="myBtn12" class="image-button plaque" data-modal="myModal6"><strong>Missed Messages</strong>Sketch on paper<br><br>Ava Carzola</button>
+					<button id="myBtn12" class="image-button plaque" data-modal="myModal6"><strong>Missed Messages</strong><br><br>Sketch on paper<br><br>Ava Carzola</button>
 					<div id="myModal12" class="modal">
 		
 			  			<!-- Modal content -->
@@ -534,9 +538,62 @@
 		
 					</div>
         
-				</div> <!-- filterdiv 3 -->
+				</div> <!-- filterdiv 6 -->
 
 <!-- ///////////////////////////////////////////////////////////////////////////////////// -->
+				
+
+
+				
+			<!-- ESCAPE ROOM -->
+				<div class="filterDiv POMO" style="position: absolute; top: 900px; left: 470px;">
+    
+			  		<!-- Trigger/Open The Modal -->
+					<button id="myBtn11" class="image-button"  data-modal="myModal11">
+						<img class="folder" style="max-height: 300px;" src="MEDIA/CreativeReadingReflection2.jpg">
+					</button>
+			        
+			    	<!-- The Modal -->
+					<div id="myModal11" class="modal">
+			
+			  			<!-- Modal content -->
+						<div class="modal-content">
+							<span class="close">&times;</span>
+							<img class="folder" style="max-height: 550px;" src="MEDIA/thumbnail.jpg">
+			             </div>
+			                
+					</div>
+
+					<!-- BLURB BUTTON & MODAL -->
+					<button id="myBtn12" class="image-button plaque" data-modal="myModal6"><strong>TimeLiner</strong><br><br>Interactive Escape Room Concept<br><br>Maya Hawkins</button>
+					<div id="myModal12" class="modal">
+		
+			  			<!-- Modal content -->
+						<div class="modal-content">
+							<span class="close">&times;</span>
+							<div style="display: flex;">
+								<iframe src="MEDIA/POMO Escape Room.pdf" width="100%" height="600px" style="border: none;">
+  									Your browser does not support PDFs. <a href="MEDIA/POMO Escape Room.pdf">Download the PDF</a>.
+								</iframe>
+								<div>
+									<h1>TimeLiner</h1>
+									<p style="line-height: 1.5; color: black; padding: 20px;">I was somewhat inspired by the Disneyland discussion 
+										from the book and when we talked about it in class, a place that somewhat resembles reality but in a clearly 
+										idealized, fake, or "hyperreal" way. At the same time, I wanted to tie in our discussions on how the big events 
+										of our lives happen throughout history, and how much it has changed with technology evolving and media becoming a 
+										big part of how we experience things. <br><br>
+										I had lots of fun working on this project! I love escape rooms and themed entertainment, so it was fun dabbling in creating a condensed world of my own inspired by the textbook.
+									</p>
+								</div>
+							</div>
+						</div>
+		
+					</div>
+        
+				</div> <!-- filterdiv 8 -->
+
+<!-- ///////////////////////////////////////////////////////////////////////////////////// -->
+				
 				
 			</div> <!-- books -->
 
