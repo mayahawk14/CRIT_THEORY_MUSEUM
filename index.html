@@ -33,7 +33,7 @@
 			background-image: url("MEDIA/museumbg.png");
 			background-size: 800px;
 			width: 1800px;
-			height: 100px;
+			height: 210px;
 			border: 2 solid #ccc;
 			overflow-x: hidden;
 			overflow-y: hidden;
@@ -80,6 +80,7 @@
 	  		padding: 12px 16px;
 	  		background-color: #f1f1f1;
 	  		cursor: pointer;
+			border-radius: 12px;
 		}
 		
 		.btn:hover {
@@ -181,11 +182,13 @@
 
 
 		.museumEntrance {
-			position: sticky;
+			/* position: sticky; */
 			top: 0px;
 			left: 0px;
 			z-index: 3;
-			/*background-image: url("https://media.istockphoto.com/id/2179298261/photo/minimalist-design-with-white-walls-and-directed-lighting.jpg?s=612x612&w=0&k=20&c=RaK2VGBEk2RlMxaOYCkIFT3hkzD98Kl62zIczMXviiM="); */
+			
+			/*background-color: 
+			background-image: url("https://media.istockphoto.com/id/2179298261/photo/minimalist-design-with-white-walls-and-directed-lighting.jpg?s=612x612&w=0&k=20&c=RaK2VGBEk2RlMxaOYCkIFT3hkzD98Kl62zIczMXviiM="); */
 		}
 
 		.frame {
@@ -246,7 +249,7 @@
 
 		<div class="museumEntrance">
 
-			<h1 style="text-align: center;">The Gallery</h1>
+			<h1 style="font-size: 40px; color: white; text-align: center; font-family: 'Times New Roman', serif";>The Gallery</h1>
 	
 			<div id="myBtnContainer" class="navigation">
 				<button class="btn active" onclick="filterSelection('all')"> Show all</button>
@@ -371,7 +374,7 @@
 
 
 			<!-- STATUR OF LIBERTY -->
-				<div class="filterDiv Behaviorism" style="position: absolute; top: 200px; left: 950px;">
+				<div class="filterDiv Behaviorism" style="position: absolute; top: 200px; left: 990px;">
     
 			  		<!-- Trigger/Open The Modal -->
 					<button id="myBtn5" class="image-button frame"  data-modal="myModal5">
@@ -400,7 +403,11 @@
 								<img class="folder" style="max-height: 600px;" src="MEDIA/CreativeReadingReflection1.jpg">
 								<div>
 									<h1>Liberty's Tears</h1>
-									<p class="descrip"> The Statue of Liberty holds a lot of symbolism in the United States of America. I feel like it is often presented as a form of propaganda, that our country is so great and free. I drew her crying blood because I believe that much of this propaganda is a lie.</p>
+									<p class="descrip"> The Statue of Liberty holds a lot of symbolism in the United States of America. 
+										It is often presented as a form of propaganda, that our country is the land of the free. The Statue 
+										of Liberty is crying blood because its symbolism is ironic. The first thing lots of immigrants see 
+										is this statue. It should bring hope. However, our country is being antagonistic to those entering it.
+</p>
 								</div>
 							</div>
 						</div>
@@ -413,7 +420,7 @@
 
 		<!-- FEM POEMM -->
 								
-				<div class="filterDiv FemGen" style="position: absolute; top: 330px; left: 1600px;">
+				<div class="filterDiv FemGen" style="position: absolute; top: 310px; left: 1400px;">
     
 			  		<!-- Trigger/Open The Modal -->
 					<button id="myBtn7" class="image-button frame" data-modal="myModal7">
@@ -545,9 +552,10 @@
 								<img class="folder" style="max-height: 600px;" src="MEDIA/CreativeReadingReflection2.jpg">
 								<div>
 									<h1>Missed Messages</h1>
-									<p style="line-height: 1.5; color: black; padding: 20px; text-align: left;">The medium someone uses to convey information can wildly change how 
-										it is interpreted. The short comic/illustration I made shows the main character receiving the same kind of message on different 
-										mediums. Specifically, it shows them being uncaring and then later panicked when the message becomes blood on a mirror.</p>
+									<p style="line-height: 1.5; color: black; padding: 20px; text-align: left;">The medium someone uses to convey information
+										can wildly change how it is interpreted. This short comic shows the main character receiving the same kind of message 
+										on different mediums. Specifically, it shows them being uncaring and then later panicked when the message becomes blood 
+										on a mirror. A message can wildly change meaning depending upon who and how it is written.</p>
 								</div>
 							</div>
 						</div>
